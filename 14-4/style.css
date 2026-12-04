@@ -1,1 +1,24 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
 
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+}
+
+.nav-links-item {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+}
+
+.nav-links-item:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
